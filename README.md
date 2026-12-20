@@ -1,8 +1,10 @@
 # Hi, I'm Ishika 👋
 
-### B.Tech Computer Science Student | Aspiring Software Engineer
+### B.Tech Computer Science Student | Aspiring Software Engineer | Co-Founder at ZFO Beverages
 
-I enjoy building practical software applications and solving engineering problems. My interests include backend development, distributed systems, full-stack engineering, and cybersecurity.
+I enjoy building practical software applications, solving engineering problems, and turning ideas into useful products.
+
+My interests include backend development, distributed systems, full-stack engineering, cybersecurity, and entrepreneurship.
 
 I focus on building projects that demonstrate real-world workflows, reliable system design, and clean engineering practices.
 
@@ -24,9 +26,21 @@ A distributed payment processing and reconciliation platform designed around tra
 
 ### 3. [SentinelX](https://github.com/ishika1715/SentinelX)
 
-A cybersecurity analytics platform focused on explainable behavioral anomaly detection, multi-signal threat correlation, and incident monitoring.
+A cybersecurity analytics platform for behavioural compromise detection using machine learning, multi-signal threat correlation, and explainable anomaly detection.
 
-**Tech:** Python · FastAPI · scikit-learn · Isolation Forest
+Built around synthetic telemetry to demonstrate endpoint and network behaviour analysis.
+
+**Tech:** Python · FastAPI · React · TypeScript · Vite · Tailwind CSS · scikit-learn · Isolation Forest · SQLite
+
+---
+
+## 🚀 Entrepreneurship
+
+### Co-Founder — [ZFO Beverages](https://www.zfo.co.in/)
+
+Co-building ZFO, a startup beverage brand, with a focus on developing the brand and building a business from the ground up.
+
+**Website:** [www.zfo.co.in](https://www.zfo.co.in/)
 
 ---
 
@@ -38,11 +52,15 @@ Python · Java · TypeScript · JavaScript · SQL
 
 **Backend Development**
 
-FastAPI · Spring Boot · REST APIs · SQLAlchemy
+FastAPI · Spring Boot · REST APIs · SQLAlchemy · Pydantic
 
 **Frontend Development**
 
-React · HTML · CSS
+React · Vite · Tailwind CSS · HTML · CSS
+
+**Machine Learning & Cybersecurity**
+
+scikit-learn · Isolation Forest · Behavioural Anomaly Detection · Security Analytics
 
 **Databases & Infrastructure**
 
@@ -54,6 +72,8 @@ PostgreSQL · SQLite · Redis · Apache Kafka · Docker · Git · GitHub
 
 - Building reliable backend and full-stack applications.
 - Exploring distributed systems and event-driven architecture.
+- Developing cybersecurity and machine learning projects.
+- Growing my entrepreneurial journey with ZFO Beverages.
 - Strengthening problem-solving and software engineering fundamentals.
 - Preparing for software engineering opportunities.
 
@@ -63,19 +83,5 @@ PostgreSQL · SQLite · Redis · Apache Kafka · Docker · Git · GitHub
 
 I'm always interested in learning, collaborating, and building useful software.
 
-- GitHub: [@ishika1715](https://github.com/ishika1715)
-
-<!--
-**ishika1715/ishika1715** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **GitHub:** [@ishika1715](https://github.com/ishika1715)
+- **ZFO Beverages:** [Official Website](https://www.zfo.co.in/)
