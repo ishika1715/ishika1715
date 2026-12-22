@@ -1,3 +1,5 @@
+![Ishika Sachan - GitHub Banner](Futuristic%20Developer%20Portfolio%20Banner.png)
+
 # Hi, I'm Ishika 👋
 
 ### B.Tech Computer Science Student | Aspiring Software Engineer | Co-Founder at ZFO Beverages
